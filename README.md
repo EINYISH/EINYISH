@@ -16,7 +16,6 @@ Here are some ideas to get you started:
 -->
 
 🛠 Tech Stacks
-🛠 Tech Stacks
 <table>
   <tr>
     <th align="left">Languages & Frameworks</th>
